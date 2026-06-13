@@ -1,14 +1,13 @@
 p {
-    color: blue;
+  color: blue;
 }
 .highlight {
-    color: orange;
+  color: orange;
 }
 #main-text {
-    color: red;
+  color: red;
 }
 
-
 #main-text.highlight {
-    color: green;
+  color: green;
 }

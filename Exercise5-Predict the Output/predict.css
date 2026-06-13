@@ -1,0 +1,13 @@
+/* * {
+    color: orange;
+}
+div {
+    color: blue;
+} */
+
+* {
+  color: purple;
+}
+.highlight {
+  color: green;
+}

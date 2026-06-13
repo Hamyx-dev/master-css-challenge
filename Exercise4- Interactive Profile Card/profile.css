@@ -1,0 +1,31 @@
+h2,
+p,
+button {
+  margin-bottom: 10px;
+}
+
+.btn {
+  background-color: darkblue;
+  color: white;
+  border: none;
+  padding: 12px;
+}
+
+.btn:hover {
+  background-color: #ff0000;
+  transform: scale(1.05);
+}
+
+input {
+  border: 1px solid lightgrey;
+  padding: 5px;
+}
+
+input :focus {
+  border: blue;
+  outline: none;
+}
+
+#user-name {
+  margin: 0;
+}

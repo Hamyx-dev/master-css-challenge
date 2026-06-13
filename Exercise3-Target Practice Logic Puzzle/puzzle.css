@@ -1,0 +1,15 @@
+li:nth-child(2) {
+  color: gray;
+}
+
+.container p:nth-of-type(2) {
+  background-color: navy;
+}
+
+/* .container p:nth-child(1) {
+    background-color: navy;
+} */
+
+div p {
+  line-height: 1.6;
+}
